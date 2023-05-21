@@ -6,7 +6,7 @@ build:
   generateHashes: true
   verifyHashes: true
 
-readers:
+readers: # References only. Section is not directly read.
   - reader: &csv_example
       type: csv
       config:
