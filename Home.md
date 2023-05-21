@@ -1,1 +1,1 @@
-Welcome to the dsbuild wiki!
+[Descriptor Format](Descriptor.md) - YAML dataset descriptor format.
