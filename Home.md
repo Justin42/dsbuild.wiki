@@ -1,1 +1,1 @@
-[Descriptor Format](Descriptor.md) - YAML dataset descriptor format.
+[Descriptor Format](Descriptor) - YAML dataset descriptor format.
