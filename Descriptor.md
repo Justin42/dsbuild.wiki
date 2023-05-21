@@ -53,8 +53,8 @@ input:
     steps: [ *debug_step1, *step_name1 ]
 
 output:
-  - name: 'Bluemoon'
-    path: 'out/bluemoon.json'
+  - name: 'Example'
+    path: 'out/example.json'
     description: 'Example output.'
     #sha512: ...
     writer: fastchat
