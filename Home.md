@@ -1,2 +1,2 @@
-[Install](Install) - Installing from source.
+[Install](Install) - Installing from source.\
 [Descriptor Format](Descriptor) - YAML dataset descriptor format.
